@@ -1,0 +1,14 @@
+# Obsidian
+.obsidian/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Claudian
+.claudian/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
